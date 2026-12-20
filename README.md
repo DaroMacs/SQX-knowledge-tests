@@ -11,10 +11,6 @@ npm run dev
 
 Abre http://localhost:3000
 
-## Deploy en Vercel
-
-Sube el repo a GitHub e impórtalo en Vercel. No requiere configuración.
-
 ## Agregar un test
 
 Edita `data/tests.ts` y agrega un objeto al arreglo `tests`:
